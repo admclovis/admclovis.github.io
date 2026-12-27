@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   if (window.clovisAnalytics) return;
-  const id = "G-C2KGF7F0KL";
+  const id = "G-8EWR73ZP5C";
   const dashboard = "https://clovis-gestao-recrutamento.clovisbasilio.chatgpt.site";
   const page = document.currentScript?.dataset.page;
   const sitePages = {
