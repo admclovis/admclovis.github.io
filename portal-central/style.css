@@ -65,3 +65,19 @@ body.effects-off .scene-photo,body.effects-off .fog,body.effects-off .intro-cont
 .intro h1{font-size:clamp(62px,7.8vw,116px);margin-bottom:18px}
 .question-line{max-width:455px;font-family:var(--serif);font-style:italic;font-size:16px;line-height:1.55;color:#c2a8a5;margin:0 0 20px;text-shadow:0 2px 14px #080103}
 @media(max-width:700px){.intro h1{font-size:clamp(47px,13.5vw,84px);margin-bottom:14px}.question-line{font-size:15px;margin-bottom:16px}}
+
+/* Acesso ao termo por convite, sem expor o destino no HTML. */
+.staff-access-dialog{box-sizing:border-box;width:min(92vw,440px);max-height:calc(100svh - 32px);margin:auto;padding:28px;border:1px solid #813b46;border-radius:22px;box-shadow:0 20px 80px #000b,inset 0 1px 0 #ab3e4b55;color:#f9e2df;background:radial-gradient(ellipse at 20% 0,#351018 0,#1d0b10 45%,#15090d 100%);text-align:left;overflow:auto}
+.staff-access-dialog::backdrop{background:#080307c7;backdrop-filter:blur(5px)}
+.staff-access-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;color:#d28d90;font:700 12px var(--sans);letter-spacing:.14em}
+.staff-access-close{display:grid;place-items:center;width:36px;height:36px;flex:none;border:1px solid #74343c;border-radius:50%;background:#220e14;color:#f0c6c3;font-size:25px;line-height:1}
+.staff-access-dialog h2{font:600 clamp(25px,6vw,32px) Georgia,serif;line-height:1.13;margin:0 0 10px;letter-spacing:-.025em}
+.staff-access-dialog p{font-size:14px;line-height:1.5;color:#cfaeb0}
+.staff-access-dialog label{display:block;color:#e3c5c6;font-size:14px;font-weight:700;margin:24px 0 9px}
+.staff-access-dialog input{display:block;width:100%;height:51px;border:1px solid #65303a;border-radius:12px;padding:0 14px;color:#fff1ef;background:#170b10;font:16px var(--sans);outline-offset:2px}
+.staff-access-dialog input::placeholder{color:#ab8b91}
+.staff-access-dialog input:focus{outline:2px solid #cc555d}
+.staff-access-status{min-height:22px;margin-top:7px;color:#efa0a0!important;font-size:13px!important}
+.staff-access-submit{width:100%;min-height:48px;padding:12px 20px;margin-top:10px;border:1px solid #d96b71;border-radius:999px;background:linear-gradient(180deg,#b84d56,#861d30 60%,#62141f);box-shadow:0 0 20px #ac303b40,inset 0 1px 1px #f2a0a477;color:#fff5f4;font:700 14px var(--sans);transition:filter .2s}
+.staff-access-submit:hover{filter:brightness(1.13)}.staff-access-submit:disabled{cursor:wait;opacity:.65}
+@media(max-width:420px){.staff-access-dialog{padding:22px}}
