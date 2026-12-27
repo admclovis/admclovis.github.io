@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100508">
+  <meta name="description" content="Submundo do Clóvis A Peste. Acesso aos sistemas e redes sociais.">
+  <meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'">
+  <link rel="icon" href="assets/sigil.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/clovis-lua-sangue-v7.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="atmosphere.js" defer></script>
+  <script src="sound.js" defer></script>
+  <script src="portal.js" defer></script>
+  <title>Submundo do Clóvis A Peste</title>
+</head>
+<body data-stage="intro">
+  <a class="skip" href="#sistemas">Ir para os sistemas</a>
+  <div class="scene" aria-hidden="true">
+    <div class="scene-photo"></div>
+    <canvas id="ravens"></canvas>
+    <div class="scene-shade"></div>
+    <canvas id="mist"></canvas>
+    <div class="fog fog-one"></div><div class="fog fog-two"></div>
+    <canvas id="embers"></canvas>
+    <div class="grain"></div>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Clóvis — início">
+      <span class="sigil" aria-hidden="true">✝</span>
+      <span><strong>CLÓVIS</strong><small>A PESTE</small></span>
+    </a>
+    <nav class="portal-nav" id="sistemas" aria-label="Sistemas do Clóvis" tabindex="-1">
+      <a class="portal-link" href="https://admclovis.github.io/" rel="noreferrer" aria-label="Assinatura do Termo STAFF">Assinatura STAFF</a>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <a class="portal-link" href="https://admclovis.github.io/portal-recrutamento/" id="recruitment-link" rel="noreferrer" aria-label="Gestão de Recrutamento, acesso restrito">Recrutamento</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="intro" aria-labelledby="titulo">
+      <div class="intro-content">
+        <div class="eyebrow"><span class="line"></span> CLÓVIS · A PESTE <span class="line"></span></div>
+        <h1 id="titulo">Qual o preço<br> <em>do poder?</em></h1>
+        <p class="question-line">Você estaria disposto a pagar o preço para ter poder?</p>
+        <h2>Submundo do Clóvis A Peste</h2>
+        <section class="social-area" id="redes" aria-labelledby="redes-title">
+          <h3 id="redes-title">Minhas redes sociais</h3>
+          <div class="social-list" id="social-list">
+            <a class="social-link instagram" href="https://www.instagram.com/clovis_admiro/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Clóvis (abre em nova aba)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a class="social-link youtube" href="https://www.youtube.com/@ratonildoclovis" target="_blank" rel="noopener noreferrer" aria-label="YouTube do Clóvis (abre em nova aba)">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg>
+              <span>YouTube</span>
+            </a>
+          </div>
+        </section>
+        <p class="intro-foot">A confiança é conquistada. Não concedida.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <span class="footer-identity">CLÓVIS <span class="footer-x">✝</span> A PESTE <span class="copyright">© 2026 CLÓVIS</span></span>
+    <div class="footer-controls">
+      <button class="effect-toggle" type="button" id="effects-toggle" aria-pressed="true">Efeitos ativos</button>
+      <button class="sound-toggle" type="button" id="sound-toggle" aria-pressed="true" aria-label="Silenciar sons do portal">
+        <span class="sound-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="sound-label">Som ativo</span>
+      </button>
+    </div>
+  </footer>
+</body>
+</html>

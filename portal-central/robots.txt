@@ -1,0 +1,3 @@
+# Portal Central do Clóvis — não autoriza coleta automatizada.
+User-agent: *
+Disallow: /
