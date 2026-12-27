@@ -1,6 +1,6 @@
 (() => {
   "use strict";
-  const lock = Object.freeze({"salt":"I5H0IjnFrSzSadn2vBDN0A==","iv":"6I8lK6utTyzBuBeG","ciphertext":"tgAEkF2zsmiBk8SE1u7tEQT8av3xJtqkPUxtZoCPKKCxLApQFbXwJ0nSjtvRCNUKIIOhDGwWIA==","iterations":600000});
+  const lock = Object.freeze({"salt":"VU53t7ujqE11bZA9HXCUbw==","iv":"9c27o6Eg7AhDBAs9","ciphertext":"DOcYUARoevQ71u2z5YeqD5Wmm0vYjBdTmpbklWyrbAwLTzkk/L9VS9L9ZKjLVrv96vaC4JKDWg==","iterations":600000});
   const button = document.getElementById("staff-access-link");
   const dialog = document.getElementById("staff-access-dialog");
   const form = document.getElementById("staff-access-form");
