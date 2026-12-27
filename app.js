@@ -32,6 +32,7 @@ form.addEventListener('submit',async event=>{
  currentPdfUrl=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
  saveLink.href=currentPdfUrl;saveLink.download='Termo_STAFF_'+values.nome.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]+/g,'_')+'.pdf';
  openLink.href=currentPdfUrl;result.hidden=false;
+ if(typeof window.clovisAnalytics==='function')window.clovisAnalytics('staff_pdf_generated');
  status.textContent='Termo gerado. Clique em “Baixar PDF preenchido” acima para salvar.';
  }catch(error){status.textContent=error.message.includes('WinAnsi')?'Use letras, números e acentos comuns nos campos, sem emojis.':error.name==='TimeoutError'?'O modelo demorou para carregar. Tente novamente.':error.message||'Não foi possível gerar o PDF. Tente novamente.';}
  finally{button.disabled=false;}

@@ -7,7 +7,7 @@
   <meta name="description" content="Submundo do Clóvis A Peste. Acesso aos sistemas e redes sociais.">
   <meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://*.googletagmanager.com; style-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; base-uri 'none'; object-src 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'">
   <link rel="icon" href="assets/sigil.svg" type="image/svg+xml">
   <link rel="preload" href="assets/clovis-lua-sangue-v7.webp" as="image">
   <link rel="stylesheet" href="style.css">
@@ -15,6 +15,7 @@
   <script src="sound.js" defer></script>
   <script src="portal.js" defer></script>
   <script src="staff-access.js?v=2" defer></script>
+  <script src="../analytics.js" data-page="portal" defer></script>
   <title>Submundo do Clóvis A Peste</title>
 </head>
 <body data-stage="intro">
