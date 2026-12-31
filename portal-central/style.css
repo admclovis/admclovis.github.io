@@ -81,3 +81,7 @@ body.effects-off .scene-photo,body.effects-off .fog,body.effects-off .intro-cont
 .staff-access-submit{width:100%;min-height:48px;padding:12px 20px;margin-top:10px;border:1px solid #d96b71;border-radius:999px;background:linear-gradient(180deg,#b84d56,#861d30 60%,#62141f);box-shadow:0 0 20px #ac303b40,inset 0 1px 1px #f2a0a477;color:#fff5f4;font:700 14px var(--sans);transition:filter .2s}
 .staff-access-submit:hover{filter:brightness(1.13)}.staff-access-submit:disabled{cursor:wait;opacity:.65}
 @media(max-width:420px){.staff-access-dialog{padding:22px}}
+
+/* Permite os três sistemas na navegação sem cortar os links em telas pequenas. */
+@media(max-width:700px){.portal-nav{flex-wrap:wrap;gap:4px 14px}.portal-nav .nav-divider{display:none}.portal-link{min-height:40px}}
+@media(max-width:370px){.portal-nav{gap:4px 10px}}
