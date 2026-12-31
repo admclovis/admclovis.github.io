@@ -17,7 +17,7 @@
     history: "Histórico", reports: "Relatórios", access: "Controle de acesso",
     audit: "Auditoria", notifications: "Notificações", settings: "Configurações"
   };
-  const events = new Set(["staff_term_open", "staff_pdf_generated", "staff_pdf_download", "staff_pdf_open", "staff_model_open", "recruitment_open", "instagram_open", "youtube_open"]);
+  const events = new Set(["staff_term_open", "staff_pdf_generated", "staff_pdf_download", "staff_pdf_open", "staff_model_open", "recruitment_open", "screen_open", "instagram_open", "youtube_open"]);
   if (page !== "bridge" && !Object.hasOwn(sitePages, page)) return;
   if (page === "bridge" && window.parent === window) return;
 
@@ -60,6 +60,7 @@
   const clickEvents = {
     "staff-access-link": "staff_term_open",
     "recruitment-link": "recruitment_open",
+    "screen-link": "screen_open",
     "save-pdf": "staff_pdf_download",
     "open-pdf": "staff_pdf_open"
   };
